@@ -71,7 +71,7 @@ rock-vs-mine-prediction-ml
 ### 1️⃣ Clone the repository
 
 ```
-git clone <your-repo-link>
+git clone <https://github.com/meetgupta2274-code/rock-vs-mine-prediction-ml.git>
 cd rock-vs-mine-prediction-ml
 ```
 
